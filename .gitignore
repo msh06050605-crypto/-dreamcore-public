@@ -1,0 +1,29 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Workspace (runtime files)
+workspace/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# YouTube OAuth token
+.youtube_token.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

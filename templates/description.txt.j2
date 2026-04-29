@@ -1,0 +1,18 @@
+{{ mood }} Dreamcore Ambient Playlist | {{ duration_display }}
+
+{{ intro_text }}
+
+🎵 Tracklist:
+{% for track in tracks %}
+{{ "%02d:%02d"|format(track.start_minutes, track.start_seconds) }} - {{ track.title }}
+{% endfor %}
+
+---
+
+This video contains AI-generated music and visuals.
+Music created with AI assistance. Video clips created with AI tools.
+All content is original and created for this channel.
+
+Tags: {{ tags | join(", ") }}
+
+#dreamcore #ambient #relaxing #backrooms #studymusic #sleepmusic #liminalspace

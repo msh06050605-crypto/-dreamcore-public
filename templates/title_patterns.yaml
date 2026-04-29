@@ -1,0 +1,18 @@
+patterns:
+  - "{mood} Dreamcore Ambient | {duration} Playlist"
+  - "Dreamcore {mood} Mix | {duration} of Ethereal Music"
+  - "{mood} Backrooms Ambient | {duration} Loop"
+  - "Liminal Space Music | {mood} {duration} Playlist"
+  - "{mood} Ambient Dreamcore | {duration} Study & Sleep"
+
+moods:
+  - "Peaceful"
+  - "Dreamy"
+  - "Ethereal"
+  - "Serene"
+  - "Floating"
+  - "Nostalgic"
+  - "Gentle"
+  - "Calm"
+  - "Tranquil"
+  - "Soft"

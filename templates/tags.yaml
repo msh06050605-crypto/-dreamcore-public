@@ -1,0 +1,27 @@
+default:
+  - "dreamcore"
+  - "ambient music"
+  - "backrooms music"
+  - "study music"
+  - "sleep music"
+  - "relaxing music"
+  - "dreamcore ambient"
+  - "liminal space music"
+  - "peaceful music"
+  - "ethereal ambient"
+  - "lo-fi ambient"
+  - "meditation music"
+
+moods:
+  peaceful:
+    - "calm music"
+    - "serene ambient"
+    - "gentle music"
+  dreamy:
+    - "dream music"
+    - "surreal ambient"
+    - "floating music"
+  nostalgic:
+    - "nostalgic music"
+    - "memory music"
+    - "retro ambient"

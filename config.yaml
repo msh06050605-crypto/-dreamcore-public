@@ -1,0 +1,91 @@
+pipeline:
+  workspace_dir: "./workspace"
+  log_level: "INFO"
+  max_retries: 3
+  retry_delay_seconds: 30
+
+music:
+  provider: "placeholder"
+  tracks_per_video: 6
+  target_duration_seconds: 300
+  genre_prompt: >
+    Dreamcore ambient music, dreamy and peaceful atmosphere,
+    soft synthesizers, ethereal pads, gentle reverb,
+    nature-inspired soundscapes, calming and meditative,
+    nostalgic backrooms aesthetic, warm and comforting
+  style_tags:
+    - "ambient"
+    - "dreamcore"
+    - "peaceful"
+    - "ethereal"
+
+video:
+  provider: "manual"
+  clip_duration_seconds: 10
+  resolution: [1280, 720]
+  prompt: >
+    Slow motion nature scene, reeds swaying gently in the wind,
+    soft golden hour lighting, dreamy atmosphere,
+    peaceful and serene, high quality, seamless loop
+  fallback_clips_dir: "./workspace/video_clips/manual"
+
+thumbnail:
+  provider: "gemini"
+  resolution: [1280, 720]
+  prompt_template: >
+    Dreamcore liminal space, {theme}, soft pastel colors,
+    ethereal glow, slightly surreal architecture,
+    peaceful and nostalgic atmosphere, high quality digital art
+  themes:
+    - "empty swimming pool at sunset"
+    - "endless hallway with warm light"
+    - "abandoned playground in golden hour"
+    - "misty field with distant structures"
+    - "surreal staircase leading nowhere"
+    - "foggy bridge over calm water"
+    - "quiet library with infinite shelves"
+    - "moonlit garden with glowing flowers"
+    - "floating islands in pastel sky"
+    - "serene underwater room"
+
+editing:
+  output_resolution: [1920, 1080]
+  crossfade_duration_seconds: 2.0
+  target_video_duration_minutes: 30
+  max_video_duration_hours: 4
+  audio_fade_in_seconds: 3.0
+  audio_fade_out_seconds: 5.0
+  audio_crossfade_seconds: 4.0
+  video_codec: "libx264"
+  audio_codec: "aac"
+  video_bitrate: "4000k"
+  audio_bitrate: "192k"
+  crf: 23
+  preset: "medium"
+
+upload:
+  default_category_id: "10"
+  default_privacy: "private"
+  default_language: "en"
+  ai_disclosure: true
+  title_pattern: "{mood} Dreamcore Ambient | {duration} Playlist"
+  tags:
+    - "dreamcore"
+    - "ambient music"
+    - "backrooms music"
+    - "study music"
+    - "sleep music"
+    - "relaxing music"
+    - "dreamcore ambient"
+    - "liminal space music"
+    - "peaceful music"
+    - "ethereal ambient"
+  schedule:
+    videos_per_month: 10
+
+notifications:
+  enabled: true
+  on_error: true
+  on_auth_expiry: true
+  on_upload_complete: true
+  provider: "console"
